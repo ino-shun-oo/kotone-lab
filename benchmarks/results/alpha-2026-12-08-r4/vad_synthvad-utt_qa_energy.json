@@ -1,0 +1,109 @@
+{
+  "experiment_id": "EXP-P0-QA-002",
+  "kind": "vad-manifest",
+  "tool": "kotone_bench 0.1.0a0",
+  "department": "QA",
+  "environment": {
+    "timestamp_utc": "2026-12-07T15:01:32+00:00",
+    "git": {
+      "commit": "3a425dc3e6f7628ff8e0a98dfd5c5a44bacdb542",
+      "dirty": true,
+      "bench_code_dirty": true
+    },
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "runtime": {
+      "kotone": {
+        "version": "0.1.0a0",
+        "git_commit": "3a425dc3e6f7628ff8e0a98dfd5c5a44bacdb542",
+        "git_dirty": false
+      }
+    }
+  },
+  "conditions": {
+    "model": "kotone_bench.baselines:EnergyVAD",
+    "model_kwargs": {},
+    "manifest": "datasets/synth_vad/processed/manifests/test.jsonl",
+    "manifest_sha256": "62b498a76b69be2e1ec81124e90c0888afa935b43ff1f1986e1ca1418bd7112d",
+    "n_utts": 150,
+    "collar_s": 0.2,
+    "label_field": "utt"
+  },
+  "verdict_qa": "NOT VERIFIED",
+  "anomalies": [],
+  "results": {
+    "label": "MEASURED",
+    "frame": {
+      "precision": 0.9694926889544861,
+      "recall": 0.8006583995071452,
+      "f1": 0.8770239667471216,
+      "tp": 211839,
+      "fp": 6666,
+      "fn": 52742
+    },
+    "event": {
+      "precision": 0.16500994035785288,
+      "recall": 0.282312925170068,
+      "f1": 0.2082810539523212,
+      "tp": 83,
+      "fp": 420,
+      "fn": 211
+    },
+    "endpoint": {
+      "early_cut_rate": 0.47619047619047616,
+      "late_rate": 0.15306122448979592,
+      "miss_rate": 0.013605442176870748,
+      "n_utts": 294
+    },
+    "rtf": 0.0009835991566609326,
+    "audio_s": 3114.133312500001,
+    "vad_label_source": [
+      "\"synthetic:exact\""
+    ],
+    "resources": {
+      "wall_s": 7.81581030000234,
+      "cpu_s": 7.734375,
+      "cpu_percent_one_core": 98.95806964503328,
+      "cpu_percent_all_cores": 8.246505803752774,
+      "logical_cpus": 12,
+      "memory": {
+        "peak_working_set_bytes": 71888896,
+        "working_set_bytes": 52563968,
+        "peak_commit_bytes": 59076608,
+        "private_bytes": 40656896,
+        "source": "GetProcessMemoryInfo"
+      },
+      "gpu": {
+        "measured": false,
+        "dedicated_peak_bytes": null,
+        "shared_peak_bytes": null,
+        "reason": "per-process GPU counters not integrated in 0.1-alpha (NOT VERIFIED)"
+      }
+    },
+    "eou": {
+      "clips": 150,
+      "n_eou": 294,
+      "miss_rate": 0.45918367346938777,
+      "false_eou_per_clip": 2.2933333333333334,
+      "delay_s": {
+        "n": 159,
+        "p50": -0.027000000000000135,
+        "p95": 0.6970000000000027,
+        "p99": null,
+        "p99_note": "n<1000: P99 not reported",
+        "max": 0.9801000000000037
+      },
+      "note": "offline segment ends vs placed EOU times (not streaming latency)"
+    }
+  }
+}

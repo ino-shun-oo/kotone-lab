@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kotone-lab"
+version = "0.1.0a0"
+description = "Kotone lab: training, data scripts, benchmarks and experiment records"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+# 実行環境（kotone）は別リポジトリ。uv では下記 tool.uv.sources で隣のチェックアウトを使う
+dependencies = [
+    "kotone[runtime]",
+]
+
+[project.optional-dependencies]
+# 学習環境。torch は CPU 版インデックスから導入（下記 tool.uv）
+ml = ["torch==2.15.0", "onnx==1.23.2", "onnxscript==0.7.2", "soundfile==0.14.0"]
+# データ前処理：日本語 G2P・アクセントラベル
+data = ["pyopenjtalk-plus>=0.4.1"]
+# 開発・テスト
+dev = ["pytest>=8"]
+
+# パッケージとしては配布しない（依存関係の導入にだけ使う）
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# torch は CPU 版のみ使用する（GPU による学習は前提としない）
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+kotone = { path = "../kotone", editable = true }

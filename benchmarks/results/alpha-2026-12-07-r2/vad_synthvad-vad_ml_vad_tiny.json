@@ -1,0 +1,106 @@
+{
+  "experiment_id": "EXP-P0-QA-002",
+  "kind": "vad-manifest",
+  "tool": "kotone_bench 0.1.0a0",
+  "department": "QA",
+  "environment": {
+    "timestamp_utc": "2026-12-07T11:50:39+00:00",
+    "git": {
+      "commit": "dbc941a75c0ddd8e4025db4c91de024e36d2aa7a",
+      "dirty": true,
+      "bench_code_dirty": true
+    },
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    }
+  },
+  "conditions": {
+    "model": "kotone.vad:detect",
+    "model_kwargs": {
+      "model": "vad_tiny"
+    },
+    "manifest": "datasets/synth_vad/processed/manifests/test.jsonl",
+    "manifest_sha256": "62b498a76b69be2e1ec81124e90c0888afa935b43ff1f1986e1ca1418bd7112d",
+    "n_utts": 150,
+    "collar_s": 0.2,
+    "label_field": "vad"
+  },
+  "verdict_qa": "NOT VERIFIED",
+  "anomalies": [
+    "VAD reference labels are automatic or unspecified, not gold: F1 is agreement, not accuracy"
+  ],
+  "results": {
+    "label": "MEASURED",
+    "frame": {
+      "precision": 0.9598658021591157,
+      "recall": 0.9675887301244928,
+      "f1": 0.9637117940216169,
+      "tp": 237753,
+      "fp": 9941,
+      "fn": 7964
+    },
+    "event": {
+      "precision": 0.495850622406639,
+      "recall": 0.403035413153457,
+      "f1": 0.4446511627906976,
+      "tp": 239,
+      "fp": 243,
+      "fn": 354
+    },
+    "endpoint": {
+      "early_cut_rate": 0.06070826306913996,
+      "late_rate": 0.1551433389544688,
+      "miss_rate": 0.08768971332209106,
+      "n_utts": 593
+    },
+    "rtf": 0.001295452119501985,
+    "audio_s": 3114.133312500001,
+    "vad_label_source": [
+      "\"auto:energy+strict_edge_filter(source, trimmed)+placement\""
+    ],
+    "resources": {
+      "wall_s": 9.572294099998544,
+      "cpu_s": 25.78125,
+      "cpu_percent_one_core": 269.331988034132,
+      "cpu_percent_all_cores": 22.444332336177666,
+      "logical_cpus": 12,
+      "memory": {
+        "peak_working_set_bytes": 134828032,
+        "working_set_bytes": 80826368,
+        "peak_commit_bytes": 516562944,
+        "private_bytes": 451784704,
+        "source": "GetProcessMemoryInfo"
+      },
+      "gpu": {
+        "measured": false,
+        "dedicated_peak_bytes": null,
+        "shared_peak_bytes": null,
+        "reason": "per-process GPU counters not integrated in 0.1-alpha (NOT VERIFIED)"
+      }
+    },
+    "eou": {
+      "clips": 150,
+      "n_eou": 294,
+      "miss_rate": 0.11904761904761904,
+      "false_eou_per_clip": 1.4866666666666666,
+      "delay_s": {
+        "n": 259,
+        "p50": 0.06759999999999877,
+        "p95": 0.2378000000000018,
+        "p99": null,
+        "p99_note": "n<1000: P99 not reported",
+        "max": 0.6786000000000012
+      },
+      "note": "offline segment ends vs placed EOU times (not streaming latency)"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "dataset": "OpenSLR SLR26 Simulated Room Impulse Response Database (16 kHz)",
+  "checked": "2026-12-07",
+  "dest": "downloads",
+  "files": [
+    {"url": "https://www.openslr.org/resources/26/sim_rir_16k.zip", "path": "sim_rir_16k.zip", "size": 178818025, "sha256": null}
+  ]
+}

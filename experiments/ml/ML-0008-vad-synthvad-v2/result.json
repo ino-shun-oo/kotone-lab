@@ -1,0 +1,98 @@
+{
+ "params": 14081,
+ "epochs_run": 4,
+ "steps": 400,
+ "train_seconds": 402.6012008190155,
+ "audio_s_per_s": 251.72986812093293,
+ "s_per_step": 1.0065030020475387,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.1335028735548258,
+   "dev_f1": 0.9642884360377386,
+   "epoch_s": 103.33630895614624
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.12282513447105885,
+   "dev_f1": 0.9646912910352312,
+   "epoch_s": 102.17905759811401
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.12054143965244293,
+   "dev_f1": 0.9668908830637093,
+   "epoch_s": 98.35215592384338
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.11949578121304512,
+   "dev_f1": 0.9675160890899919,
+   "epoch_s": 98.73132586479187
+  }
+ ],
+ "test": {
+  "model": {
+   "precision": 0.9742164574502772,
+   "recall": 0.9599941765898914,
+   "f1": 0.9670530286939547,
+   "frames": 239628
+  },
+  "energy_baseline": {
+   "precision": 0.9874720442742884,
+   "recall": 0.523112913913934,
+   "f1": 0.6839196639537937,
+   "frames": 239628
+  },
+  "clips": 300
+ },
+ "experiment": "ML-0008-vad-synthvad-v2",
+ "task": "vad",
+ "model": "vad_tiny_v2",
+ "data": "datasets/synth_vad/processed/manifests",
+ "data_kind": "DE synth_vad: real FLEURS speech composited with silence/RIR/synthetic noise; labels automatic",
+ "args": {
+  "task": "vad",
+  "data": "datasets/synth_vad/processed/manifests",
+  "exp": "ML-0008-vad-synthvad-v2",
+  "name": "vad_tiny_v2",
+  "minutes": 6.0,
+  "max_epochs": 40,
+  "batch": 32,
+  "lr": 0.003,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0,
+  "init": "models/vad_tiny/weights/model.pt",
+  "train_split": "train",
+  "p_noise": 0.6
+ },
+ "peak_rss_mb": 2022.3671875,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ },
+ "git": {
+  "commit": "c72a3d0fd82f7ab5efdabc7b220b78aabd8b57e5",
+  "dirty_models_experiments_ml": true
+ },
+ "data_fingerprint": {
+  "dev.jsonl": {
+   "sha256": "2b99af533af9b8b4b80e0a4abf2a3635752ebca1a7e3f488f6e0cad840f11160",
+   "lines": 150
+  },
+  "test.jsonl": {
+   "sha256": "62b498a76b69be2e1ec81124e90c0888afa935b43ff1f1986e1ca1418bd7112d",
+   "lines": 150
+  },
+  "train.jsonl": {
+   "sha256": "2f0e8c8913a6fba351315a4e756e53b1af98c3e356e2f7fcd3be578eff935bd5",
+   "lines": 1000
+  }
+ }
+}

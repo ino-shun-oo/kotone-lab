@@ -1,0 +1,119 @@
+{
+  "experiment_id": "EXP-P0-QA-002",
+  "kind": "vad-synthetic",
+  "tool": "kotone_bench 0.1.0a0",
+  "department": "QA",
+  "environment": {
+    "timestamp_utc": "2026-12-07T11:50:37+00:00",
+    "git": {
+      "commit": "dbc941a75c0ddd8e4025db4c91de024e36d2aa7a",
+      "dirty": true,
+      "bench_code_dirty": true
+    },
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    }
+  },
+  "conditions": {
+    "model": "kotone.vad:detect",
+    "model_kwargs": {
+      "model": "vad_tiny"
+    },
+    "model_name": "kotone.vad:detect {'model': 'vad_tiny'}",
+    "n_utts": 30,
+    "seed": 0,
+    "utt_duration_s": 4.0,
+    "repeats": 5,
+    "warmup_utts": 2,
+    "chunk_ms": 20,
+    "collar_s": 0.2,
+    "sr": 16000,
+    "data": "synthetic (not speech)"
+  },
+  "verdict_qa": "NOT VERIFIED",
+  "anomalies": [],
+  "results": {
+    "label": "MEASURED",
+    "accuracy_note": "synthetic ground truth: pipeline verification, not real-speech accuracy",
+    "frame": {
+      "precision": 0.7728036367229963,
+      "recall": 1.0,
+      "f1": 0.8718434695356486,
+      "tp": 7820,
+      "fp": 2299,
+      "fn": 0
+    },
+    "event": {
+      "precision": 0.09259259259259259,
+      "recall": 0.08333333333333333,
+      "f1": 0.08771929824561403,
+      "tp": 5,
+      "fp": 49,
+      "fn": 55
+    },
+    "endpoint": {
+      "early_cut_rate": 0.0,
+      "late_rate": 0.1,
+      "miss_rate": 0.0,
+      "n_utts": 60,
+      "end_offset_s": {
+        "n": 60,
+        "median": 0.32499999999999984,
+        "mean": 0.45649999999999985,
+        "stdev": 0.43557974065703225,
+        "cv": 0.9541724877481542,
+        "q1": 0.2791667499999998,
+        "q3": 0.3874997500000001,
+        "iqr": 0.10833300000000029,
+        "min": 0.16999999999999993,
+        "max": 2.2,
+        "outliers_3iqr": 6
+      }
+    },
+    "rtf": {
+      "n": 5,
+      "median": 0.0026220408333756497,
+      "mean": 0.0026035016666719458,
+      "stdev": 8.677334943741518e-05,
+      "cv": 0.03332947719919745,
+      "q1": 0.0025575141666195123,
+      "q3": 0.0026232608333278526,
+      "iqr": 6.574666670834022e-05,
+      "min": 0.002490641666736337,
+      "max": 0.002724050833300377,
+      "outliers_3iqr": 0
+    },
+    "resources": {
+      "wall_s": 1.562119399997755,
+      "cpu_s": 6.640625,
+      "cpu_percent_one_core": 425.10354842334993,
+      "cpu_percent_all_cores": 35.42529570194583,
+      "logical_cpus": 12,
+      "memory": {
+        "peak_working_set_bytes": 85807104,
+        "working_set_bytes": 80891904,
+        "peak_commit_bytes": 464674816,
+        "private_bytes": 458493952,
+        "source": "GetProcessMemoryInfo"
+      },
+      "gpu": {
+        "measured": false,
+        "dedicated_peak_bytes": null,
+        "shared_peak_bytes": null,
+        "reason": "per-process GPU counters not integrated in 0.1-alpha (NOT VERIFIED)"
+      }
+    },
+    "streaming": {
+      "supported": false
+    }
+  }
+}

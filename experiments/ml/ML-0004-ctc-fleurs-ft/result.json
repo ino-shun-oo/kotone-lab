@@ -1,0 +1,68 @@
+{
+ "params": 2167727,
+ "epochs_run": 2,
+ "steps": 288,
+ "train_seconds": 3773.734282016754,
+ "train_audio_hours_seen": 14.83776666666667,
+ "audio_s_per_s": 14.154669091182946,
+ "s_per_step": 13.103244034780396,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.9786329693819216,
+   "dev_per": 0.4907732248105529,
+   "epoch_s": 1960.7383542060852,
+   "elapsed_s": 1960.738532781601
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.315963191095655,
+   "dev_per": 0.44720039292730845,
+   "epoch_s": 1812.992171049118,
+   "elapsed_s": 3773.7323064804077
+  }
+ ],
+ "test": {
+  "per": 0.4543177414890673,
+  "per_with_pau": 0.4624110774085611,
+  "n": 648
+ },
+ "test_noisy": {
+  "per": 0.47222529753667314,
+  "per_with_pau": 0.4801615908812688,
+  "n": 648
+ },
+ "experiment": "ML-0004-ctc-fleurs-ft",
+ "task": "ctc",
+ "model": "phoneme_ctc",
+ "data": "datasets/fleurs_ja/processed/manifests",
+ "data_kind": "real speech (DE manifest fleurs_ja); labels automatic (not gold)",
+ "args": {
+  "task": "ctc",
+  "data": "datasets/fleurs_ja/processed/manifests",
+  "exp": "ML-0004-ctc-fleurs-ft",
+  "name": null,
+  "minutes": 50.0,
+  "max_epochs": 6,
+  "batch": 16,
+  "lr": 0.001,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0,
+  "init": ".tmp/ml/phoneme_ctc_synth.pt",
+  "train_split": "train",
+  "p_noise": 0.3
+ },
+ "peak_rss_mb": 3756.39453125,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ },
+ "note": "data_kind corrected by hand after the run (train.py hard-coded the synthetic label at run time). git/data_fingerprint/per_merge_devoiced missing: process started before those were added. Stopped by the 50-minute cap after 2 of 6 epochs.",
+ "note_publication": "2026-12-07: example ref/hyp phoneme strings (derived from FLEURS text) removed before publication; data-derived licensing undecided. Metrics unchanged."
+}

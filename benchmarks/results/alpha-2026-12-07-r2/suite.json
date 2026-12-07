@@ -1,0 +1,47 @@
+{
+ "environment": {
+  "timestamp_utc": "2026-12-07T11:49:51+00:00",
+  "git": {
+   "commit": "dbc941a75c0ddd8e4025db4c91de024e36d2aa7a",
+   "dirty": true,
+   "bench_code_dirty": false
+  },
+  "python": "3.13.5",
+  "implementation": "CPython",
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null
+  }
+ },
+ "experiment_id": "EXP-P0-QA-002",
+ "model_files": {
+  "models/vad_tiny/kotone_model.json": "33f1611f95feb17cc9fb57310c4a06b157a02f78513a652143a64242232e6e9d",
+  "models/vad_tiny/model.onnx": "cd9f4cccf593c480217c58492daedd321a29db6d2d6a9a862385b80d07baed36",
+  "models/vad_tiny/weights/model.pt": "4004cab03795aef420fe096bca03824fb4eea317ce3529fc06c5b72df000ced9",
+  "models/phoneme_ctc/kotone_model.json": "17bbdc3c3190d4af8df521bf37aa81aeddfa47627a20399d542fc9b58cbcc494",
+  "models/phoneme_ctc/model.onnx": "6d73d42e59f6dfe7155908940b50253c7b734996ae333761fe9091c83795589b",
+  "models/phoneme_ctc/weights/model.pt": "7e3de0dda3bea28d772228c608f8ed83d148b7cccc099c21214fbd763812c8e9"
+ },
+ "freeze": {
+  "fleurs_ja": "{\n  \"version\": \"1.2\",\n  \"manifest_sha256\": \"a116684ad4dd844a4ec3525fa2887bcf5689a6f6784c65470de1bc976f7cba54\",\n  \"manifest_sha256_ok\": true,\n  \"n_frozen\": 648,\n  \"missing_ids\": [],\n  \"extra_ids\": [],\n  \"hash_mismatch\": [],\n  \"missing_audio\": [],\n  \"verdict\": \"PASS\"\n}\n",
+  "synth_vad": "{\n  \"version\": \"2.0\",\n  \"manifest_sha256\": \"62b498a76b69be2e1ec81124e90c0888afa935b43ff1f1986e1ca1418bd7112d\",\n  \"manifest_sha256_ok\": true,\n  \"n_frozen\": 150,\n  \"missing_ids\": [],\n  \"extra_ids\": [],\n  \"hash_mismatch\": [],\n  \"missing_audio\": [],\n  \"verdict\": \"PASS\"\n}\n"
+ },
+ "item_files": [
+  "asr_fleurs_ml_phoneme_ctc.json",
+  "vad_synthetic_ml_vad_tiny.json",
+  "vad_synthetic_qa_energy.json",
+  "vad_synthetic_se_energy.json",
+  "vad_synthvad-utt_ml_vad_tiny.json",
+  "vad_synthvad-utt_qa_energy.json",
+  "vad_synthvad-utt_se_energy.json",
+  "vad_synthvad-vad_ml_vad_tiny.json",
+  "vad_synthvad-vad_qa_energy.json",
+  "vad_synthvad-vad_se_energy.json"
+ ]
+}

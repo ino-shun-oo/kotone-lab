@@ -1,0 +1,10 @@
+{
+ "model": "phoneme_ctc",
+ "data": "datasets/fleurs_ja/processed/manifests",
+ "dev": {
+  "per": 0.7501403311815885,
+  "per_with_pau": 0.755728088336784,
+  "n": 266
+ },
+ "note_publication": "2026-12-07: example ref/hyp phoneme strings (derived from FLEURS text) removed before publication; data-derived licensing undecided. Metrics unchanged."
+}

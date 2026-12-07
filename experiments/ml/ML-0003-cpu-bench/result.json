@@ -1,0 +1,136 @@
+{
+ "experiment": "ML-0003-cpu-bench",
+ "note": "dummy fixed-size inputs; excludes data loading and feature extraction",
+ "train_ctc": {
+  "params": 2167727,
+  "batch": 32,
+  "audio_per_item_s": 4.0,
+  "runs": [
+   {
+    "threads": 1,
+    "median_s_per_step": 4.544381850006175,
+    "p90_s": 4.979694350004138,
+    "audio_s_per_s": 28.166647131518243
+   },
+   {
+    "threads": 2,
+    "median_s_per_step": 3.9320142500000657,
+    "p90_s": 4.218567650001205,
+    "audio_s_per_s": 32.553289958193275
+   },
+   {
+    "threads": 4,
+    "median_s_per_step": 3.520723800007545,
+    "p90_s": 3.7279985999994096,
+    "audio_s_per_s": 36.3561606280293
+   },
+   {
+    "threads": 6,
+    "median_s_per_step": 3.2244054000038886,
+    "p90_s": 3.371280450002814,
+    "audio_s_per_s": 39.69724154408302
+   },
+   {
+    "threads": 12,
+    "median_s_per_step": 3.2681158500054153,
+    "p90_s": 3.546361649998289,
+    "audio_s_per_s": 39.166298220360794
+   }
+  ]
+ },
+ "train_vad": {
+  "params": 14081,
+  "batch": 32,
+  "audio_per_item_s": 4.0,
+  "runs": [
+   {
+    "threads": 1,
+    "median_s_per_step": 0.3639784500046517,
+    "p90_s": 0.5040962500061141,
+    "audio_s_per_s": 351.6691716181663
+   },
+   {
+    "threads": 2,
+    "median_s_per_step": 0.21099295000749407,
+    "p90_s": 0.22973074999754317,
+    "audio_s_per_s": 606.6553408322585
+   },
+   {
+    "threads": 4,
+    "median_s_per_step": 0.17556455000158167,
+    "p90_s": 0.18150079999031732,
+    "audio_s_per_s": 729.0765704058526
+   },
+   {
+    "threads": 6,
+    "median_s_per_step": 0.17127349998918362,
+    "p90_s": 0.18195659999764757,
+    "audio_s_per_s": 747.3427004649495
+   },
+   {
+    "threads": 12,
+    "median_s_per_step": 0.20276990000274964,
+    "p90_s": 0.21712669999396894,
+    "audio_s_per_s": 631.2574006214151
+   }
+  ]
+ },
+ "ort_inference": {
+  "vad_tiny": [
+   {
+    "threads": 1,
+    "audio_s": 10.0,
+    "median_ms": 1.341400005912874,
+    "p90_ms": 1.3640100005432032,
+    "rtf": 0.0001341400005912874
+   },
+   {
+    "threads": 2,
+    "audio_s": 10.0,
+    "median_ms": 1.324299992120359,
+    "p90_ms": 1.3796400089631788,
+    "rtf": 0.0001324299992120359
+   },
+   {
+    "threads": 4,
+    "audio_s": 10.0,
+    "median_ms": 1.2770500034093857,
+    "p90_ms": 1.3001200000871904,
+    "rtf": 0.00012770500034093858
+   }
+  ],
+  "phoneme_ctc": [
+   {
+    "threads": 1,
+    "audio_s": 10.0,
+    "median_ms": 36.203049996402115,
+    "p90_ms": 39.6867100003874,
+    "rtf": 0.0036203049996402113
+   },
+   {
+    "threads": 2,
+    "audio_s": 10.0,
+    "median_ms": 31.776250005350448,
+    "p90_ms": 34.40099000290502,
+    "rtf": 0.003177625000535045
+   },
+   {
+    "threads": 4,
+    "audio_s": 10.0,
+    "median_ms": 28.546500005177222,
+    "p90_ms": 29.172220012696926,
+    "rtf": 0.0028546500005177224
+   }
+  ]
+ },
+ "peak_rss_mb": 767.41015625,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 12,
+  "onnxruntime": "1.32.0"
+ }
+}

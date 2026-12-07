@@ -1,0 +1,122 @@
+{
+  "experiment_id": "EXP-P0-QA-002",
+  "kind": "asr-run",
+  "tool": "kotone_bench 0.1.0a0",
+  "department": "QA",
+  "environment": {
+    "timestamp_utc": "2026-12-07T11:27:55+00:00",
+    "git": {
+      "commit": "22c5111457df58ec47038edb8bf2aec92e0726e3",
+      "dirty": true,
+      "bench_code_dirty": true
+    },
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    }
+  },
+  "conditions": {
+    "model": "kotone.asr:transcribe {'model': 'phoneme_ctc'}",
+    "manifest": "datasets/fleurs_ja/processed/manifests/test.jsonl",
+    "manifest_sha256": "d90cdc03827669df459fdd090df00e721792d6f122f351325c3be32cebbf5db9",
+    "n_utts": 648,
+    "normalizer": "kotone-norm-0.1",
+    "phoneme_fold": "lower+drop(pau,sil,sp)",
+    "hyp_out": "benchmarks\\results\\alpha-2026-12-07\\asr_fleurs_ml_phoneme_ctc.hyp.jsonl"
+  },
+  "verdict_qa": "NOT VERIFIED",
+  "anomalies": [],
+  "results": {
+    "label": "MEASURED",
+    "rtf": 0.005678958458374737,
+    "rtf_per_utt": {
+      "n": 648,
+      "median": 0.005734320423199962,
+      "mean": 0.0058487463747132745,
+      "stdev": 0.0007512878377592804,
+      "cv": 0.12845279819405933,
+      "q1": 0.005323068510006136,
+      "q3": 0.00626273726286327,
+      "iqr": 0.0009396687528571345,
+      "min": 0.004246735791174142,
+      "max": 0.010159197154280264,
+      "outliers_3iqr": 1
+    },
+    "audio_s": 8496.059999999996,
+    "resources": {
+      "wall_s": 61.75911499999347,
+      "cpu_s": 290.296875,
+      "cpu_percent_one_core": 470.04701249367105,
+      "cpu_percent_all_cores": 39.17058437447259,
+      "logical_cpus": 12,
+      "memory": {
+        "peak_working_set_bytes": 153174016,
+        "working_set_bytes": 112943104,
+        "peak_commit_bytes": 533712896,
+        "private_bytes": 488443904,
+        "source": "GetProcessMemoryInfo"
+      },
+      "gpu": {
+        "measured": false,
+        "dedicated_peak_bytes": null,
+        "shared_peak_bytes": null,
+        "reason": "per-process GPU counters not integrated in 0.1-alpha (NOT VERIFIED)"
+      }
+    },
+    "hyp_note": "model text is a kana reading: compare with kana_cer; cer vs kanji text is indicative only",
+    "cer": {
+      "unit": "char",
+      "rate": 1.1074255906719852,
+      "sub": 30285,
+      "del": 785,
+      "ins": 5021,
+      "ref_len": 32590,
+      "n_utts": 648,
+      "warnings": []
+    },
+    "cer_ci95": [
+      1.0963336026640689,
+      1.1195541089300174
+    ],
+    "missing_hyp": 0,
+    "extra_hyp": 0,
+    "mock_hyp": 0,
+    "kana_cer": {
+      "unit": "kana",
+      "rate": 0.6569878822850548,
+      "sub": 20687,
+      "del": 7138,
+      "ins": 639,
+      "ref_len": 43325,
+      "n_utts": 648,
+      "warnings": []
+    },
+    "per": {
+      "unit": "phone",
+      "rate": 0.4588292277885414,
+      "sub": 19588,
+      "del": 12924,
+      "ins": 643,
+      "ref_len": 72260,
+      "n_utts": 648,
+      "warnings": []
+    },
+    "per_ci95": [
+      0.451136528875945,
+      0.4663188985207268
+    ],
+    "reference_label_source": [
+      "{\"accent\": \"auto:pyopenjtalk-plus 0.4.1.post10\", \"phonemes\": \"auto:pyopenjtalk-plus 0.4.1.post10\", \"vad\": \"auto:energy\", \"vad_reliable\": false}",
+      "{\"accent\": \"auto:pyopenjtalk-plus 0.4.1.post10\", \"phonemes\": \"auto:pyopenjtalk-plus 0.4.1.post10\", \"vad\": \"auto:energy\", \"vad_reliable\": true}"
+    ],
+    "reference_note": "some reference labels are automatic (auto:), not gold"
+  }
+}

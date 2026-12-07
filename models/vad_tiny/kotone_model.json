@@ -1,0 +1,29 @@
+{
+ "task": "vad",
+ "input": "features",
+ "output": "prob",
+ "features": {
+  "sample_rate": 16000,
+  "n_fft": 512,
+  "win_length": 400,
+  "hop_length": 160,
+  "n_mels": 80,
+  "f_min": 0.0,
+  "f_max": 8000.0,
+  "log_floor": 1e-10,
+  "mel": "htk",
+  "window": "hann_periodic",
+  "center": true
+ },
+ "frame_shift_ms": 10,
+ "params": 14081,
+ "provenance": "Kotone ML; synthetic TTS (ML-0001), DE synth_vad fine-tune (ML-0005), then final synth_vad ed6d028 (ML-0008); see experiments/ml",
+ "status": "0.1-alpha prototype",
+ "threshold": 0.8,
+ "postprocess": {
+  "min_speech_ms": 150,
+  "min_silence_ms": 200,
+  "pad_ms": 50
+ },
+ "causal": true
+}

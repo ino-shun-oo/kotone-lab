@@ -1,0 +1,44 @@
+{
+ "dev": {
+  "kept": 266,
+  "rejected": 0,
+  "hours": 0.942,
+  "reject_reasons": {},
+  "gender": {
+   "male": 236,
+   "female": 30
+  },
+  "sentences": 135,
+  "g2p_labelled": 266,
+  "limit": null
+ },
+ "g2p_backend": "pyopenjtalk-plus 0.4.1.post10",
+ "test": {
+  "kept": 648,
+  "rejected": 2,
+  "hours": 2.36,
+  "reject_reasons": {
+   "clipping": 2
+  },
+  "gender": {
+   "male": 569,
+   "female": 79
+  },
+  "sentences": 321,
+  "g2p_labelled": 648,
+  "limit": null
+ },
+ "train": {
+  "kept": 2292,
+  "rejected": 0,
+  "hours": 7.419,
+  "reject_reasons": {},
+  "gender": {
+   "female": 1925,
+   "male": 367
+  },
+  "sentences": 1332,
+  "g2p_labelled": 2292,
+  "limit": null
+ }
+}

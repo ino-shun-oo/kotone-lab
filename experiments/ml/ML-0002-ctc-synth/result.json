@@ -1,0 +1,153 @@
+{
+ "params": 2167727,
+ "epochs_run": 12,
+ "steps": 1500,
+ "train_seconds": 1231.09667634964,
+ "train_audio_hours_seen": 22.032999999999973,
+ "audio_s_per_s": 64.42938359251391,
+ "s_per_step": 0.8207311175664266,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 3.9824556522369385,
+   "dev_per": 0.962791440434366,
+   "epoch_s": 114.3274335861206,
+   "elapsed_s": 114.32764315605164
+  },
+  {
+   "epoch": 2,
+   "train_loss": 3.0064023666381834,
+   "dev_per": 0.8396678377515171,
+   "epoch_s": 92.90585684776306,
+   "elapsed_s": 207.2346978187561
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.6648359394073484,
+   "dev_per": 0.7962312360268284,
+   "epoch_s": 104.67267489433289,
+   "elapsed_s": 311.9095411300659
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.7772481212615967,
+   "dev_per": 0.18811881188118812,
+   "epoch_s": 94.11785936355591,
+   "elapsed_s": 406.029221534729
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.0662753629684447,
+   "dev_per": 0.09517725966145002,
+   "epoch_s": 87.26690173149109,
+   "elapsed_s": 493.2980365753174
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.7938693563938141,
+   "dev_per": 0.0651549025870329,
+   "epoch_s": 93.1836404800415,
+   "elapsed_s": 586.483145236969
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.663336042881012,
+   "dev_per": 0.040083040562120725,
+   "epoch_s": 107.65901637077332,
+   "elapsed_s": 694.1446425914764
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.5461855909824371,
+   "dev_per": 0.030341743851804534,
+   "epoch_s": 102.81273174285889,
+   "elapsed_s": 796.9592161178589
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.49745043349266055,
+   "dev_per": 0.02251676780581284,
+   "epoch_s": 105.93426537513733,
+   "elapsed_s": 902.8952519893646
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.4504997127056122,
+   "dev_per": 0.017885659533695305,
+   "epoch_s": 106.50778436660767,
+   "elapsed_s": 1009.4050953388214
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.4242710840702057,
+   "dev_per": 0.01740657936761418,
+   "epoch_s": 111.28515386581421,
+   "elapsed_s": 1120.692724943161
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.4203219221830368,
+   "dev_per": 0.01740657936761418,
+   "epoch_s": 110.40180969238281,
+   "elapsed_s": 1231.0965795516968
+  }
+ ],
+ "test": {
+  "per": 0.024796139124646364,
+  "per_with_pau": 0.024549918166939442,
+  "n": 300,
+  "example": {
+   "ref": "m a d o w a k a w a y o r i sh i z u k a n a d e s U",
+   "hyp": "m a d o w a k a w a y o r i sh i z u k a n a d e s U"
+  }
+ },
+ "test_noisy": {
+  "per": 0.046929605591612585,
+  "per_with_pau": 0.04631751227495908,
+  "n": 300,
+  "example": {
+   "ref": "m a d o w a k a w a y o r i sh i z u k a n a d e s U",
+   "hyp": "m a d o w a k a w a y o r i sh i z u k a n a d e s U"
+  }
+ },
+ "test_shift": {
+  "per": 0.039180327868852456,
+  "per_with_pau": 0.038350449293966624,
+  "n": 300,
+  "example": {
+   "ref": "n a my o m o y u ny u pau my u gy a p e sh i",
+   "hyp": "n a ny o m o y u ny u pau ny u d a p e sh i"
+  }
+ },
+ "experiment": "ML-0002-ctc-synth",
+ "task": "ctc",
+ "model": "phoneme_ctc",
+ "data": ".tmp/ml/synth_v1",
+ "data_kind": "synthetic (pyopenjtalk-plus TTS, single voice) - not a real-speech result",
+ "args": {
+  "task": "ctc",
+  "data": ".tmp/ml/synth_v1",
+  "exp": "ML-0002-ctc-synth",
+  "name": null,
+  "minutes": 30.0,
+  "max_epochs": 12,
+  "batch": 32,
+  "lr": 0.002,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0,
+  "init": null,
+  "train_split": "train",
+  "p_noise": 0.6
+ },
+ "peak_rss_mb": 1451.8203125,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ }
+}

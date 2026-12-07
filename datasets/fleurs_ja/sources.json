@@ -1,0 +1,14 @@
+{
+  "dataset": "google/fleurs (config ja_jp)",
+  "revision": "main",
+  "checked": "2026-12-07",
+  "dest": "downloads",
+  "files": [
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/dev.tsv", "path": "dev.tsv", "size": 142341, "sha256": null},
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/test.tsv", "path": "test.tsv", "size": 361174, "sha256": null},
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/train.tsv", "path": "train.tsv", "size": 1246771, "sha256": null},
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/audio/dev.tar.gz", "path": "dev.tar.gz", "size": 179387192, "sha256": "2547f19203e1272aeba99c2235326fea525d6cfb9348bafbea2c3a7929e8e441"},
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/audio/test.tar.gz", "path": "test.tar.gz", "size": 448762391, "sha256": "5de465fa7aaafc4e2c13aba44771550b8cd2dd29bb9b265daeb6d92ca8e0c136"},
+    {"url": "https://huggingface.co/datasets/google/fleurs/resolve/main/data/ja_jp/audio/train.tar.gz", "path": "train.tar.gz", "size": 1332680503, "sha256": "9a67e38bff0077e74dded7c7b735f7958f1d1d2075e330e62f95c9e18deb30a7"}
+  ]
+}

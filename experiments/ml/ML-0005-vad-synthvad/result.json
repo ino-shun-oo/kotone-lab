@@ -1,0 +1,105 @@
+{
+ "params": 14081,
+ "epochs_run": 5,
+ "steps": 500,
+ "train_seconds": 470.29988718032837,
+ "audio_s_per_s": 270.16515703794215,
+ "s_per_step": 0.9405997743606568,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.19712372079491616,
+   "dev_f1": 0.9365089213696275,
+   "epoch_s": 77.38781094551086
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1526224421709776,
+   "dev_f1": 0.9401502001487833,
+   "epoch_s": 83.31471681594849
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1439856829494238,
+   "dev_f1": 0.9418960244648318,
+   "epoch_s": 94.7310242652893
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.1392999815940857,
+   "dev_f1": 0.936498318272431,
+   "epoch_s": 101.67610096931458
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.13105819307267666,
+   "dev_f1": 0.9331297764445398,
+   "epoch_s": 113.18878960609436
+  }
+ ],
+ "test": {
+  "model": {
+   "precision": 0.9743622264096246,
+   "recall": 0.9324251689081798,
+   "f1": 0.9529325249040902,
+   "frames": 240300
+  },
+  "energy_baseline": {
+   "precision": 0.955471867568864,
+   "recall": 0.5410841333233154,
+   "f1": 0.6909072123864416,
+   "frames": 240300
+  },
+  "clips": 300
+ },
+ "experiment": "ML-0005-vad-synthvad",
+ "task": "vad",
+ "model": "vad_tiny",
+ "data": "datasets/synth_vad/processed/manifests",
+ "data_kind": "DE synth_vad: real FLEURS speech composited with silence/RIR/synthetic noise; labels automatic",
+ "args": {
+  "task": "vad",
+  "data": "datasets/synth_vad/processed/manifests",
+  "exp": "ML-0005-vad-synthvad",
+  "name": null,
+  "minutes": 6.0,
+  "max_epochs": 30,
+  "batch": 32,
+  "lr": 0.003,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0,
+  "init": ".tmp/ml/vad_tiny_synth.pt",
+  "train_split": "train",
+  "p_noise": 0.6
+ },
+ "peak_rss_mb": 2120.23828125,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ },
+ "git": {
+  "commit": "af637be68dbd8dfc0d5fe320adb98f91ae353855",
+  "dirty_models_experiments_ml": true
+ },
+ "data_fingerprint": {
+  "dev.jsonl": {
+   "sha256": "388d66e3a8e3a3984ce482d215da9eda0b31aae3d0625f82020c1e47f919ae95",
+   "lines": 150
+  },
+  "test.jsonl": {
+   "sha256": "86b130ce4d0f3675b8be1642e81b7aeee2a95b3113bc344231916e83004e2fb0",
+   "lines": 150
+  },
+  "train.jsonl": {
+   "sha256": "adfbfeb9ba7c0236f98c5db4e8afe14fb22080318781bd8804dfdaa4986c7569",
+   "lines": 1000
+  }
+ },
+ "note": "data_kind corrected by hand after the run (train.py hard-coded the synthetic label at run time)."
+}

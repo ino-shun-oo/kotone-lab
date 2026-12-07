@@ -1,0 +1,239 @@
+{
+ "params": 2167727,
+ "epochs_run": 20,
+ "steps": 2880,
+ "train_seconds": 8462.051228761673,
+ "train_audio_hours_seen": 148.8912437152779,
+ "audio_s_per_s": 63.342617869431095,
+ "s_per_step": 2.9382122322089144,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.1921469978012964,
+   "dev_per": 0.41941481897277577,
+   "dev_per_merge_devoiced": 0.41338057816446816,
+   "epoch_s": 449.151802778244,
+   "elapsed_s": 449.15206933021545
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.1636305414985404,
+   "dev_per": 0.38394611282627,
+   "dev_per_merge_devoiced": 0.3773505472916082,
+   "epoch_s": 441.04433703422546,
+   "elapsed_s": 890.1982238292694
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.0867679880551642,
+   "dev_per": 0.37401768172888017,
+   "dev_per_merge_devoiced": 0.3678080269435869,
+   "epoch_s": 411.93148398399353,
+   "elapsed_s": 1302.1315548419952
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.0162966738196568,
+   "dev_per": 0.3558097109177659,
+   "dev_per_merge_devoiced": 0.3496702217232669,
+   "epoch_s": 430.15572333335876,
+   "elapsed_s": 1732.2891504764557
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.954116311788975,
+   "dev_per": 0.35159977547010945,
+   "dev_per_merge_devoiced": 0.3446884647768734,
+   "epoch_s": 431.8392879962921,
+   "elapsed_s": 2164.132040977478
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.9150271409469125,
+   "dev_per": 0.36219477968004493,
+   "dev_per_merge_devoiced": 0.355564131349986,
+   "epoch_s": 431.7618067264557,
+   "elapsed_s": 2595.897040605545
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.8754194590017642,
+   "dev_per": 0.3194990176817289,
+   "dev_per_merge_devoiced": 0.3131139489194499,
+   "epoch_s": 425.8637549877167,
+   "elapsed_s": 3021.760951280594
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.8315360943476359,
+   "dev_per": 0.33321639068200953,
+   "dev_per_merge_devoiced": 0.3270769014875105,
+   "epoch_s": 441.43820881843567,
+   "elapsed_s": 3463.20414686203
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.7940489455251377,
+   "dev_per": 0.32191973056413137,
+   "dev_per_merge_devoiced": 0.31581532416502944,
+   "epoch_s": 388.98783016204834,
+   "elapsed_s": 3852.1921467781067
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.7630337408075782,
+   "dev_per": 0.31051782206006173,
+   "dev_per_merge_devoiced": 0.3039924221161942,
+   "epoch_s": 377.1897323131561,
+   "elapsed_s": 4229.3820815086365
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.736273055509331,
+   "dev_per": 0.3148330058939096,
+   "dev_per_merge_devoiced": 0.3083777715408364,
+   "epoch_s": 402.2005178928375,
+   "elapsed_s": 4631.58532333374
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.7165981636205477,
+   "dev_per": 0.30027364580409766,
+   "dev_per_merge_devoiced": 0.29423940499579004,
+   "epoch_s": 403.574373960495,
+   "elapsed_s": 5035.15988111496
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.7004316123576273,
+   "dev_per": 0.3037117597530171,
+   "dev_per_merge_devoiced": 0.29750210496772383,
+   "epoch_s": 388.93023896217346,
+   "elapsed_s": 5424.093438625336
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.6812046013161358,
+   "dev_per": 0.29950182430536065,
+   "dev_per_merge_devoiced": 0.29420432220039294,
+   "epoch_s": 394.0153880119324,
+   "elapsed_s": 5818.109028100967
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.6556230589981479,
+   "dev_per": 0.29725652539994385,
+   "dev_per_merge_devoiced": 0.29045046309289924,
+   "epoch_s": 411.57676911354065,
+   "elapsed_s": 6229.6874623298645
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.6448354877102438,
+   "dev_per": 0.2946253157451586,
+   "dev_per_merge_devoiced": 0.2882402469828796,
+   "epoch_s": 452.17546033859253,
+   "elapsed_s": 6681.864991426468
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.6439658143341437,
+   "dev_per": 0.28981897277575075,
+   "dev_per_merge_devoiced": 0.28399522873982597,
+   "epoch_s": 521.2849555015564,
+   "elapsed_s": 7203.152121782303
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.6376373397534222,
+   "dev_per": 0.2891874824586023,
+   "dev_per_merge_devoiced": 0.2832584900364861,
+   "epoch_s": 454.98532700538635,
+   "elapsed_s": 7658.139267444611
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.6273055287763919,
+   "dev_per": 0.2888015717092338,
+   "dev_per_merge_devoiced": 0.28301291046870614,
+   "epoch_s": 435.25004744529724,
+   "elapsed_s": 8093.393059253693
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.6294632271114237,
+   "dev_per": 0.2887314061184395,
+   "dev_per_merge_devoiced": 0.28297782767330903,
+   "epoch_s": 368.6530349254608,
+   "elapsed_s": 8462.048008203506
+  }
+ ],
+ "experiment": "ML-0009-ctc-fleurs-long",
+ "task": "ctc",
+ "model": "phoneme_ctc_v2",
+ "data": "datasets/fleurs_ja/processed/manifests",
+ "data_kind": "real speech (DE manifest); labels automatic (not gold)",
+ "args": {
+  "task": "ctc",
+  "data": "datasets/fleurs_ja/processed/manifests",
+  "exp": "ML-0009-ctc-fleurs-long",
+  "name": "phoneme_ctc_v2",
+  "minutes": 200.0,
+  "max_epochs": 20,
+  "batch": 16,
+  "lr": 0.001,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0,
+  "init": "models/phoneme_ctc/weights/model.pt",
+  "train_split": "train",
+  "p_noise": 0.3,
+  "pack": false,
+  "eval_test": false,
+  "p_speed": 0.5
+ },
+ "peak_rss_mb": 4169.453125,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ },
+ "git": {
+  "commit": "b8afe1d1bd2c95a49e77687619f7ae26e72350a2",
+  "dirty_models_experiments_ml": false
+ },
+ "data_fingerprint": {
+  "dev.jsonl": {
+   "sha256": "048b5a7df21f25626a8fdb7f751f643516d2275394914822c44ea6243425ac2f",
+   "lines": 266
+  },
+  "rejects.jsonl": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": 0
+  },
+  "test.jsonl": {
+   "sha256": "a116684ad4dd844a4ec3525fa2887bcf5689a6f6784c65470de1bc976f7cba54",
+   "lines": 648
+  },
+  "train.jsonl": {
+   "sha256": "3da4ff9a637472f540d02dfd52fe4d7be8baf0af107c815af998f766e09e8249",
+   "lines": 2292
+  },
+  "train_10m.jsonl": {
+   "sha256": "0dad17256d1773548c0d0bb9454f9df00f333702c11883ccd9a5c7defb8aabce",
+   "lines": 48
+  },
+  "train_1h.jsonl": {
+   "sha256": "e5f66973777584c111fc3bc87a0a6f52055ca2ab49d882febc514dc30b4d7782",
+   "lines": 293
+  },
+  "train_5h.jsonl": {
+   "sha256": "bd7030532dee8b3c0ddc5ff000ece820c5b00915339aaac852aeb940d0658cd4",
+   "lines": 1521
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "experiment": "ML-0006-dml-trial",
+ "note": "dummy fixed-size inputs (batch 32 x 4 s); no pack_padded; same torch build for CPU and DirectML",
+ "env": {
+  "python": "3.12.16",
+  "torch": "2.4.1+cpu",
+  "torch_directml": "unknown",
+  "dml_device": "AMD Radeon RX 6400",
+  "cpu_threads": 6
+ },
+ "results": {
+  "vad": {
+   "cpu": {
+    "device": "cpu",
+    "loss_on": "cpu",
+    "median_s_per_step": 0.12420319999364438,
+    "p90_s": 0.130448099997011,
+    "audio_s_per_s": 1030.5692607481121,
+    "first_losses": [
+     0.7086743116378784,
+     0.6988720297813416,
+     0.6978781819343567,
+     0.693918764591217
+    ],
+    "last_loss": 0.6939322352409363
+   },
+   "dml": {
+    "error": "NotImplementedError: Could not run 'aten::_thnn_fused_gru_cell' with arguments from the 'CPU' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit ",
+    "trace": "istered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\functorch\\TensorWrapper.cpp:207 [backend fallback]\nPythonTLSSnapshot: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:161 [backend fallback]\nFuncTorchDynamicLayerFrontMode: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\functorch\\DynamicLayer.cpp:493 [backend fallback]\nPreDispatch: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:165 [backend fallback]\nPythonDispatcher: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:157 [backend fallback]\n\n"
+   },
+   "forward_max_abs_diff_cpu_vs_dml": "error: NotImplementedError: Could not run 'aten::_thnn_fused_gru_cell' with arguments from the 'CPU' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build pr"
+  },
+  "ctc": {
+   "cpu": {
+    "device": "cpu",
+    "loss_on": "cpu",
+    "median_s_per_step": 0.9056448499977705,
+    "p90_s": 1.003158749997965,
+    "audio_s_per_s": 141.3357565057816,
+    "first_losses": [
+     21.58671760559082,
+     10.04007625579834,
+     4.0857744216918945,
+     4.281879425048828
+    ],
+    "last_loss": 3.9425618648529053
+   },
+   "dml": {
+    "error": "NotImplementedError: Could not run 'aten::_thnn_fused_gru_cell' with arguments from the 'CPU' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit ",
+    "trace": "istered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\functorch\\TensorWrapper.cpp:207 [backend fallback]\nPythonTLSSnapshot: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:161 [backend fallback]\nFuncTorchDynamicLayerFrontMode: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\functorch\\DynamicLayer.cpp:493 [backend fallback]\nPreDispatch: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:165 [backend fallback]\nPythonDispatcher: registered at C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\aten\\src\\ATen\\core\\PythonFallbackKernel.cpp:157 [backend fallback]\n\n"
+   },
+   "forward_max_abs_diff_cpu_vs_dml": "error: NotImplementedError: Could not run 'aten::_thnn_fused_gru_cell' with arguments from the 'CPU' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build pr"
+  }
+ },
+ "conv_only_probe": {
+  "note": "GRU-free conv stack (~1.4M params, MSE loss, batch 32 x 4 s dummy) to check DirectML training works without GRU; not a Kotone model",
+  "results": {
+   "cpu": {
+    "median_s_per_step": 0.1921211000008043,
+    "first_losses": [
+     0.9978519082069397,
+     1.0140867233276367,
+     0.9971301555633545
+    ],
+    "last_loss": 0.9958627223968506
+   },
+   "dml": {
+    "median_s_per_step": 0.07704739999462618,
+    "first_losses": [
+     0.9978519082069397,
+     1.0140680074691772,
+     0.99712073802948
+    ],
+    "last_loss": 0.9958636164665222
+   }
+  }
+ }
+}

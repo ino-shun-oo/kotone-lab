@@ -1,0 +1,19 @@
+{
+ "train": {
+  "clips": 1000,
+  "hours": 5.943,
+  "speech_ratio": 0.788
+ },
+ "dev": {
+  "clips": 150,
+  "hours": 0.877,
+  "speech_ratio": 0.785
+ },
+ "test": {
+  "clips": 150,
+  "hours": 0.865,
+  "speech_ratio": 0.787
+ },
+ "seed": 0,
+ "rir": "SLR26 sim_rir_16k"
+}

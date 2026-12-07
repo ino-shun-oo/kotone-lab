@@ -1,0 +1,98 @@
+{
+ "params": 14081,
+ "epochs_run": 5,
+ "steps": 500,
+ "train_seconds": 469.52553820610046,
+ "audio_s_per_s": 180.58864342918991,
+ "s_per_step": 0.939051076412201,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.25279563598334787,
+   "dev_f1": 0.9460322593685573,
+   "epoch_s": 102.83597373962402
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.12159424804151059,
+   "dev_f1": 0.9609295922911858,
+   "epoch_s": 81.78413987159729
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.08945906512439251,
+   "dev_f1": 0.9707004826040425,
+   "epoch_s": 77.90545296669006
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07631030384451151,
+   "dev_f1": 0.9759169913398066,
+   "epoch_s": 106.01434922218323
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.061796043179929254,
+   "dev_f1": 0.979269057298303,
+   "epoch_s": 100.98353958129883
+  }
+ ],
+ "test": {
+  "model": {
+   "precision": 0.9847712247618786,
+   "recall": 0.9729234278885976,
+   "f1": 0.978811475409836,
+   "frames": 157015
+  },
+  "energy_baseline": {
+   "precision": 0.842267936765302,
+   "recall": 0.6771723042244341,
+   "f1": 0.7507508411679249,
+   "frames": 157015
+  },
+  "clips": 300
+ },
+ "test_shift": {
+  "model": {
+   "precision": 0.9817762399077278,
+   "recall": 0.9711074983600011,
+   "f1": 0.9764127270902339,
+   "frames": 147207
+  },
+  "energy_baseline": {
+   "precision": 0.8546363602819084,
+   "recall": 0.6606058013177034,
+   "f1": 0.7451980309513851,
+   "frames": 147207
+  },
+  "clips": 300
+ },
+ "experiment": "ML-0001-vad-synth",
+ "task": "vad",
+ "model": "vad_tiny",
+ "data": ".tmp/ml/synth_v1",
+ "data_kind": "synthetic (pyopenjtalk-plus TTS, single voice) - not a real-speech result",
+ "args": {
+  "task": "vad",
+  "data": ".tmp/ml/synth_v1",
+  "exp": "ML-0001-vad-synth",
+  "name": null,
+  "minutes": 7.0,
+  "max_epochs": 30,
+  "batch": 32,
+  "lr": 0.003,
+  "steps_per_epoch": 100,
+  "threads": 6,
+  "seed": 0
+ },
+ "peak_rss_mb": 1331.12109375,
+ "env": {
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "torch_threads": 6,
+  "onnxruntime": "1.32.0"
+ }
+}

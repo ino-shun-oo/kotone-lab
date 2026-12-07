@@ -1,0 +1,143 @@
+{
+  "experiment_id": "EXP-P0-QA-002",
+  "kind": "vad-synthetic",
+  "tool": "kotone_bench 0.1.0a0",
+  "department": "QA",
+  "environment": {
+    "timestamp_utc": "2026-12-07T15:01:23+00:00",
+    "git": {
+      "commit": "3a425dc3e6f7628ff8e0a98dfd5c5a44bacdb542",
+      "dirty": true,
+      "bench_code_dirty": false
+    },
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "runtime": {
+      "kotone": {
+        "version": "0.1.0a0",
+        "git_commit": "3a425dc3e6f7628ff8e0a98dfd5c5a44bacdb542",
+        "git_dirty": false
+      }
+    }
+  },
+  "conditions": {
+    "model": "kotone_bench.baselines:EnergyVAD",
+    "model_kwargs": {},
+    "model_name": "qa-baseline-energy-vad",
+    "n_utts": 30,
+    "seed": 0,
+    "utt_duration_s": 4.0,
+    "repeats": 5,
+    "warmup_utts": 2,
+    "chunk_ms": 20,
+    "collar_s": 0.2,
+    "sr": 16000,
+    "data": "synthetic (not speech)"
+  },
+  "verdict_qa": "NOT VERIFIED",
+  "anomalies": [],
+  "results": {
+    "label": "MEASURED",
+    "accuracy_note": "synthetic ground truth: pipeline verification, not real-speech accuracy",
+    "frame": {
+      "precision": 1.0,
+      "recall": 0.9445012787723785,
+      "f1": 0.971458634749441,
+      "tp": 7386,
+      "fp": 0,
+      "fn": 434
+    },
+    "event": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "tp": 55,
+      "fp": 5,
+      "fn": 5
+    },
+    "endpoint": {
+      "early_cut_rate": 0.08333333333333333,
+      "late_rate": 0.0,
+      "miss_rate": 0.0,
+      "n_utts": 60,
+      "end_offset_s": {
+        "n": 60,
+        "median": -0.013333000000000261,
+        "mean": -0.06166666666666671,
+        "stdev": 0.11471828804550037,
+        "cv": -1.8602965629000048,
+        "q1": -0.06333300000000008,
+        "q3": 0.0,
+        "iqr": 0.06333300000000008,
+        "min": -0.426667,
+        "max": 0.0,
+        "outliers_3iqr": 5
+      }
+    },
+    "rtf": {
+      "n": 5,
+      "median": 0.0009301983332989039,
+      "mean": 0.0009260626666703804,
+      "stdev": 2.171553213829247e-05,
+      "cv": 0.02344931171490776,
+      "q1": 0.0009113516667033157,
+      "q3": 0.0009406249999301508,
+      "iqr": 2.927333322683503e-05,
+      "min": 0.000897304166695297,
+      "max": 0.0009508341667242348,
+      "outliers_3iqr": 0
+    },
+    "resources": {
+      "wall_s": 0.5556562000128906,
+      "cpu_s": 0.53125,
+      "cpu_percent_one_core": 95.60767971052525,
+      "cpu_percent_all_cores": 7.967306642543771,
+      "logical_cpus": 12,
+      "memory": {
+        "peak_working_set_bytes": 44552192,
+        "working_set_bytes": 44552192,
+        "peak_commit_bytes": 33882112,
+        "private_bytes": 32374784,
+        "source": "GetProcessMemoryInfo"
+      },
+      "gpu": {
+        "measured": false,
+        "dedicated_peak_bytes": null,
+        "shared_peak_bytes": null,
+        "reason": "per-process GPU counters not integrated in 0.1-alpha (NOT VERIFIED)"
+      }
+    },
+    "streaming": {
+      "supported": true,
+      "chunk_ms": 20,
+      "chunk_compute_latency_s": {
+        "n": 6000,
+        "p50": 1.829999382607639e-05,
+        "p95": 1.8800012185238302e-05,
+        "p99": 2.3600005079060793e-05,
+        "p99_note": null,
+        "max": 9.699999645818025e-05
+      },
+      "chunk_rtf_p95": 0.0009400006092619151,
+      "eou_decision_delay_s": {
+        "n": 60,
+        "p50": 0.3466865000029635,
+        "p95": 0.3600202000082935,
+        "p99": null,
+        "p99_note": "n<1000: P99 not reported",
+        "max": 0.36002739999035827
+      },
+      "note": "audio fed faster than real time; delay = audio-clock emission time - reference end"
+    }
+  }
+}
